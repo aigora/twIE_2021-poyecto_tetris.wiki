@@ -22,7 +22,7 @@ Al iniciar el Arduino, lo primero que aparece es la inicialización de la tarjet
 
 
 
-
+https://github.com/aigora/twIE_2021-poyecto_tetris/blob/master/Images/Centro%20pala.mov
 
 
 
